@@ -1,0 +1,14 @@
+stream,is_seasonal,sample_dates,newest_date,days_silent,longest_normal_silence,allowed_silence,freshness_status
+Statutory monitoring,false,505,2026-11-24,11,15,21,On time
+Urban waste water monitoring,false,495,2026-10-29,37,8,21,Late
+Flow passed forward,false,1,2025-12-31,339,0,21,Too few dates to judge
+Operator self-monitoring,false,508,2026-11-16,19,17,21,On time
+Unspecified,false,1,2025-06-23,530,0,21,Too few dates to judge
+Catchment permit monitoring,false,89,2026-10-23,43,23,23,Late
+Planned investigation,false,414,2026-11-25,10,16,21,On time
+Pollution response,false,442,2026-11-24,11,8,21,On time
+UK government monitoring,false,426,2026-11-11,24,10,21,Late
+Bathing water events,true,40,2025-10-02,429,18,21,Seasonal
+National agency monitoring,false,487,2026-11-20,15,12,21,On time
+Permit audit,false,417,2026-11-25,10,15,21,On time
+Waste site monitoring,false,2,2026-04-10,239,1,21,Too few dates to judge
