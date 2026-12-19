@@ -1,0 +1,40 @@
+change_order,kind,item,before,after,previous_run
+1,Verdict,Send the monthly report,Not fit,Fit with conditions,2026-12-18T08:24Z
+2,Verdict,Show a long-term trend,Not fit,Fit with conditions,2026-12-18T08:24Z
+3,Verdict,Sign off a published figure,Not fit,Fit with conditions,2026-12-18T08:24Z
+4,Rule,SRC-01,Not checked,Pass,2026-12-18T08:24Z
+5,Rule,SRC-02,Not checked,Pass,2026-12-18T08:24Z
+6,Rule,SRC-03,No data,Pass,2026-12-18T08:24Z
+7,Rule,SRC-04,Not checked,Pass,2026-12-18T08:24Z
+8,Rule,SRC-05,Not checked,Pass,2026-12-18T08:24Z
+9,Rule,COM-01,Not checked,For review,2026-12-18T08:24Z
+10,Rule,COM-02,Not checked,Fail,2026-12-18T08:24Z
+11,Rule,TIM-01,Not checked,Fail,2026-12-18T08:24Z
+12,Rule,TIM-02,Not checked,For review,2026-12-18T08:24Z
+13,Rule,UNI-01,Not checked,Pass,2026-12-18T08:24Z
+14,Rule,UNI-02,Not checked,For review,2026-12-18T08:24Z
+15,Rule,UNI-03,Not checked,For review,2026-12-18T08:24Z
+16,Rule,VAL-01,Not checked,Pass,2026-12-18T08:24Z
+17,Rule,VAL-02,Not checked,Pass,2026-12-18T08:24Z
+18,Rule,VAL-03,Not checked,Pass,2026-12-18T08:24Z
+19,Rule,VAL-04,Not checked,Fail,2026-12-18T08:24Z
+20,Rule,VAL-05,Not checked,Pass,2026-12-18T08:24Z
+21,Rule,VAL-06,Not checked,For review,2026-12-18T08:24Z
+22,Rule,VAL-07,Not checked,For review,2026-12-18T08:24Z
+23,Rule,CON-01,Not checked,Pass,2026-12-18T08:24Z
+24,Rule,CON-02,Not checked,Fail,2026-12-18T08:24Z
+25,Rule,CON-03,Not checked,Pass,2026-12-18T08:24Z
+26,Rule,CON-04,Not checked,For review,2026-12-18T08:24Z
+27,Rule,ACC-01,Not checked,For review,2026-12-18T08:24Z
+28,Rule,ACC-02,Not checked,For review,2026-12-18T08:24Z
+29,Rule,ACC-03,Not checked,For review,2026-12-18T08:24Z
+30,Rule,ACC-04,Not checked,For review,2026-12-18T08:24Z
+31,Rule,REC-01,Not checked,Pass,2026-12-18T08:24Z
+32,Rule,REC-02,Not checked,Fail,2026-12-18T08:24Z
+33,Rule,PRV-01,Not checked,For review,2026-12-18T08:24Z
+34,Rule,PRV-02,Not checked,Pass,2026-12-18T08:24Z
+35,Rule,AI-01,Not checked,Fail,2026-12-18T08:24Z
+36,Rule,AI-02,Not checked,Fail,2026-12-18T08:24Z
+37,Rule,AI-03,Not checked,Fail,2026-12-18T08:24Z
+38,Rule,AI-04,Not checked,Fail,2026-12-18T08:24Z
+39,Rule,CHK-01,Fail,Pass,2026-12-18T08:24Z
